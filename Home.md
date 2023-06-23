@@ -1,4 +1,5 @@
 Welcome to the T1DPrediction wiki!
 
 
-[AI Example Model](https://github.com/keninayoung/T1DPrediction/assets/38224623/3fc6a60c-b2f2-4fc6-ba79-45caf4984289))
+![IA_temporal_pred_model_2023Jun22-173029](https://github.com/keninayoung/T1DPrediction/assets/38224623/ea0976bd-5c19-42af-b44a-fb73b8f4b36b)
+
